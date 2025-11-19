@@ -1,0 +1,41 @@
+/* Grid de integrantes: 2 columnas, gap entre columnas y filas */
+.integrantes-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* dos columnas */
+  gap: 2rem; /* separación entre columnas y filas */
+  align-items: start;
+}
+
+/* Tarjeta individual */
+.integrante-card {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+/* Imagen */
+.integrante-card img {
+  width: 160px;      /* tamaño fijo para consistencia */
+  height: auto;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+/* Texto dentro de la tarjeta */
+.integrante-info h3 {
+  margin: 0 0 0.25rem 0;
+  font-size: 1.05rem;
+}
+.integrante-info p {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.2;
+}
+
+/* Responsivo: en pantallas pequeñas usar 1 columna */
+@media (max-width: 700px) {
+  .integrantes-grid {
+    grid-template-columns: 1fr;
+  }
+  .integrante-card img { width: 120px; }
+}

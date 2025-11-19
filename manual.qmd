@@ -1,0 +1,22 @@
+---
+title: "Manual"
+format: html
+---
+
+## Montaje de experimentos en Tobii
+
+### Parte 1
+
+<iframe width="960" height="569" src="https://www.youtube.com/embed/3f3mszoyBZQ?si=pUhabm3wDCZO6opN" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+### Parte 2
+
+<iframe width="960" height="569" src="https://www.youtube.com/embed/BwWKF0r66U8?si=_by00y3Xqsh437Lw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+### Parte 3: Áreas de interés
+
+<iframe width="960" height="569" src="https://www.youtube.com/embed/a18B53cIFoE?si=rDIdh93sRc9I1ZE5" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## Calificación de Instrumentos
+
+<iframe src="https://docs.google.com/presentation/d/e/2PACX-1vQAkiKTkN_0SpPmZexco2Jyw3yFDsjDdxLfcLZwZEe89pzTeAwEGNiigT25tdY_XYcX8ia5e-nqIvur/pubembed?start=true&loop=true&delayms=3000" frameborder="0" width="960" height="569" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>

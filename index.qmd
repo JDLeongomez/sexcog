@@ -1,0 +1,52 @@
+---
+title: "SexCog"
+format:
+  html:
+    css: assets/styles.css
+---
+
+<center>
+  <img src="images/Logo_SEXCOG.png" alt="logo" style="height:250px;">
+</center>
+<br>
+<center>
+  <strong>Semillero de  Sexualidad y Afectividad desde una perspectiva Neurocognitiva</strong>
+</center>
+<br>
+
+## Lo que hacemos
+
+![](images/grupo.jpg){width=100%}
+
+## Integrantes
+
+```{r echo=FALSE, results='asis'}
+library(readr)
+
+members <- read_csv("data/members.csv", show_col_types = FALSE)
+
+# Generar todas las tarjetas en un vector
+cards <- vapply(seq_len(nrow(members)), function(i) {
+  row <- members[i, ]
+  img_path <- ifelse(file.exists(row$filename), row$filename, "images/placeholder.jpg")
+  sprintf(
+    '<div class="integrante-card">
+       <img src="%s" alt="%s">
+       <div class="integrante-info">
+         <h3>%s</h3>
+         <p><em>%s</em></p>
+         <p>%s</p>
+       </div>
+     </div>',
+    img_path,
+    row$name,
+    row$name,
+    row$role,
+    row$bio
+  )
+}, character(1))
+
+# Concatenar todo y emitir con knitr::asis_output (asegura que Pandoc no escape el HTML)
+out <- paste0('<div class="integrantes-grid">\n', paste(cards, collapse = "\n"), '\n</div>\n')
+knitr::asis_output(out)
+```

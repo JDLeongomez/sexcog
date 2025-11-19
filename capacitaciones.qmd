@@ -1,0 +1,8 @@
+---
+title: "Capacitaciones"
+format: html
+---
+
+## <img src="images/logo_zotero.png" alt="Zotero" style="height:60px;"> Zotero (Gestor de Referencia)
+
+<iframe src="https://unbosqueeduco-my.sharepoint.com/personal/jleongomez_unbosque_edu_co/_layouts/15/embed.aspx?UniqueId=44e3203c-7efb-42c0-a100-67b0ed6e0272&embed=%7B%22ust%22%3Atrue%2C%22hv%22%3A%22CopyEmbedCode%22%7D&referrer=StreamWebApp&referrerScenario=EmbedDialog.Create" width="960" height="569" frameborder="0" scrolling="no" allowfullscreen title="TPG 2-20250827_091741-Grabación de la reunión.mp4"></iframe>

@@ -1,0 +1,22 @@
+project:
+  type: website
+
+site:
+  title: "SexCog"
+  subtitle: "Semillero de  Sexualidad y Afectividad desde una perspectiva Neurocognitiva"
+  navbar:
+    right:
+      - text: "Manual"
+        href: manual.qmd
+      - text: "Capacitaciones"
+        href: capacitaciones.qmd
+
+format:
+  html:
+    include-in-header: assets/header.html
+    css: assets/styles.css
+    theme: pulse      # puedes cambiar el tema (bootstrap theme)
+    toc: false
+
+# Opcional: generar la web en docs/ para GitHub Pages
+# (Ver sección de publicación)
